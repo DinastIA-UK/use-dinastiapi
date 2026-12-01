@@ -1,17 +1,17 @@
 {
   "brand": "DinastiAPI",
   "files": {
-    "README.md": "6befbce9f0aa94ad808989ca14a8b8ffa88f6ed9bd189c7b17c561ff10cd8e1f",
+    "README.md": "099058a912e942bc7dc6ccc240ed2935869d247252f136dfdc0944c4a3cf3096",
     "api/connector-llm.txt": "7fed075738feeff31f33592371a2cb1c98080f79d4c341505302e89f81732111",
     "api/events-llm.txt": "dc9958fe41d51d6698948097f66ee60b023682fef1e00d1fbf1e5efa753646d4",
     "api/llm.txt": "fd7b3880935505a71240176f79c185ff5366630954665fb5400dcbcf1332b8e5",
     "api/network-route-llm.txt": "74809b31e253fb7bb0d92ec7b3a5bcf564cf0f05b2a0118a907ef0dab04e7069",
-    "api/spec.yml": "d01e1325f872bb3f422d2a98e87b0805dc41ffb3a785f01a3b93983ae2dad94f",
-    "api/swagger.json": "94162e9784dfb88967ed33f902a0c6c61e8c0d5312193dc0b72b923b5e7399e2",
-    "api/swagger.yaml": "5fc62c00f7284fa98363365bfcf01a2a374a4e9a631d873e1522e0c347989478",
-    "docs/CONFIGURATION.md": "cddc56bf7eec247aa14c96c9a6a1e1b376f3128be38a246a5b59323053368ea7",
+    "api/spec.yml": "2e1c02f10165ff22696cff84ccbb088afb3f00f952a7b9b6f28711ba86a1c0a4",
+    "api/swagger.json": "9fe6743ca1c6c7863ca57a02fcd8500c3b65309fa12edc1e7c5207f8298d4d68",
+    "api/swagger.yaml": "af7d228033af49200e8a505425d0779f3ba52b08a2c52633d71b1847e4961f49",
+    "docs/CONFIGURATION.md": "9646ca0c11faacea223c20a1d2f306dc63fb485e8dcac7e66fd456422fd70a84",
     "docs/INDEX.md": "906422c3337b992de82d6119b4819d05c525c5403aba5c14b7604f86924d83ee",
-    "docs/INSTALL.md": "7d0b11f259546403eff0d583328d298d4314e166d097652649dfbf5566b92dc1",
+    "docs/INSTALL.md": "0730dad5d0e6714979289c7f0acb540b0197dae2497e6ce7f7bab4b08f72fb3e",
     "docs/call-audio-implementation-guide.md": "4f8dbfc8b856dc45ae9d1d23a346f0904096229ad5bf1cfe2ecfe74eb9f60f70",
     "docs/call-video-guide.md": "d31682d0d34afa1ececdba757548d609dcf1e4c5a77612784bbcd853ce332948",
     "docs/calls-media-install.md": "f8d75ff90722b94e82be386faa5a8a3f0e99b1eb8e679e7044659148da6264bd",
@@ -29,6 +29,6 @@
   },
   "public_repository": "DinastIA-UK/use-dinastiapi",
   "schema": 1,
-  "source_commit": "8847f9ae7a9279a1d60790dee2e3467a5dbdc715",
-  "version": "2.5.0"
+  "source_commit": "0e9716a9bde1dcdc39d42c7618a0701057a10aa8",
+  "version": "2.6.0"
 }
