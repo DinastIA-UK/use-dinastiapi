@@ -6,7 +6,7 @@
     "api/events-llm.txt": "dc9958fe41d51d6698948097f66ee60b023682fef1e00d1fbf1e5efa753646d4",
     "api/llm.txt": "fd7b3880935505a71240176f79c185ff5366630954665fb5400dcbcf1332b8e5",
     "api/network-route-llm.txt": "74809b31e253fb7bb0d92ec7b3a5bcf564cf0f05b2a0118a907ef0dab04e7069",
-    "api/spec.yml": "2e1c02f10165ff22696cff84ccbb088afb3f00f952a7b9b6f28711ba86a1c0a4",
+    "api/spec.yml": "a3ce8449e7a4f086651e0ef52bcb1ab815f0065f16c9bcac07a0ce43f6b62c7f",
     "api/swagger.json": "9fe6743ca1c6c7863ca57a02fcd8500c3b65309fa12edc1e7c5207f8298d4d68",
     "api/swagger.yaml": "af7d228033af49200e8a505425d0779f3ba52b08a2c52633d71b1847e4961f49",
     "docs/CONFIGURATION.md": "9646ca0c11faacea223c20a1d2f306dc63fb485e8dcac7e66fd456422fd70a84",
@@ -29,6 +29,6 @@
   },
   "public_repository": "DinastIA-UK/use-dinastiapi",
   "schema": 1,
-  "source_commit": "0e9716a9bde1dcdc39d42c7618a0701057a10aa8",
+  "source_commit": "dd0af36eb2601d833061bd78f821ddcd6c030c48",
   "version": "2.6.0"
 }
