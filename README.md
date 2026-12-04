@@ -62,7 +62,7 @@
 - **📦 Upload/Download**: Gestão automática de mídias com URLs assinadas
 - **⚡ CDN Ready**: URLs públicas otimizadas para integração com CDN
 
-## 🧩 Docker Compose (Swarm) — v2.7.2
+## 🧩 Docker Compose (Swarm) — v2.7.3
 
 > Exemplo detalhado de configuração. Confira os nomes e defaults em [Configuração](docs/CONFIGURATION.md) e no [arquivo Swarm](docker-compose-swarm.yaml) da versão instalada. Preencha licença, credenciais, domínios e rede; deixe `SESSION_DEVICE_NAME` vazio. Para uma instalação nova, use o Quick Start atualizado mais abaixo.
 
@@ -540,7 +540,7 @@ services:
       # TRACING_SERVICE_NAME — Nome lógico do serviço reportado ao tracer.
       - TRACING_SERVICE_NAME=dinastiapi
       # TRACING_SERVICE_VERSION — Versão reportada nas tags de tracing.
-      - TRACING_SERVICE_VERSION=v2.7.2
+      - TRACING_SERVICE_VERSION=v2.7.3
       # TRACING_ENVIRONMENT — Identificador do ambiente (development, staging, production).
       - TRACING_ENVIRONMENT=development
 
@@ -1362,7 +1362,7 @@ Este é um projeto privado/comercial. Para contribuições, entre em contato atr
 
 ---
 
-## Documentação e operação atualizadas — v2.7.2
+## Documentação e operação atualizadas — v2.7.3
 
 **DinastiAPI**, da DinastIA, é um gateway REST auto-hospedado para conectar números WhatsApp, trocar mensagens e distribuir eventos para suas integrações. Inclui dashboard web, sessões independentes por usuário e engine nativo de chamadas.
 
@@ -1417,7 +1417,7 @@ Pré-requisitos: Docker com Compose v2 e uma licença válida. O exemplo cria um
 ### 1. Configure `.env`
 
 ```dotenv
-DOCKER_TAG=v2.7.2
+DOCKER_TAG=v2.7.3
 LICENSE_KEY=SUBSTITUA_PELA_SUA_LICENCA
 DINASTIAPI_ADMIN_TOKEN=SUBSTITUA_POR_UM_TOKEN_ALEATORIO
 POSTGRES_PASSWORD=SUBSTITUA_POR_UMA_SENHA_ALEATORIA_HEXADECIMAL
@@ -1474,7 +1474,7 @@ curl --fail-with-body http://localhost:8080/health
 
 Abra o dashboard em `http://localhost:8080/dashboard/` e a referência da instância em `http://localhost:8080/api/`. Se o startup falhar, consulte `docker compose logs gateway`; licença, conexão com banco e migrações precisam estar válidas antes do pareamento.
 
-O exemplo fixa a versão `v2.7.2`. Leia as notas da versão antes de atualizar; `latest` pode mudar. Os arquivos completos [`.env.sample`](.env.sample), [Compose](docker-compose.yml) e [Swarm](docker-compose-swarm.yaml) são referências que precisam de configuração para seu ambiente.
+O exemplo fixa a versão `v2.7.3`. Leia as notas da versão antes de atualizar; `latest` pode mudar. Os arquivos completos [`.env.sample`](.env.sample), [Compose](docker-compose.yml) e [Swarm](docker-compose-swarm.yaml) são referências que precisam de configuração para seu ambiente.
 
 ## Primeira sessão pela API
 
