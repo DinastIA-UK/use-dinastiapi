@@ -607,5 +607,5 @@ Se encontrar problemas:
 
 ---
 
-**Versão do Guia**: 2.7.3 <!-- x-release-please-version -->
+**Versão do Guia**: 2.7.4 <!-- x-release-please-version -->
 **Última Atualização**: 2026-11-21

@@ -1,17 +1,17 @@
 {
   "brand": "DinastiAPI",
   "files": {
-    "README.md": "4be1543cacc79144454499b4520b2828f204123f27ca4a64bab180dc759278b6",
+    "README.md": "cfd5b21b33a54470c649ac9866929f5ba5f3be0bcbd0b74420947a9e51c8bd1c",
     "api/connector-llm.txt": "7fed075738feeff31f33592371a2cb1c98080f79d4c341505302e89f81732111",
     "api/events-llm.txt": "dc9958fe41d51d6698948097f66ee60b023682fef1e00d1fbf1e5efa753646d4",
-    "api/llm.txt": "5a7e93e4eb652eada3edb37144ab55fbb9446b6fd29d80ca3909ea010aadfb63",
+    "api/llm.txt": "edf1aa0aaeb8a9c05abba943a1098b96a796f6971948f796e1fd8e2d60d6f025",
     "api/network-route-llm.txt": "74809b31e253fb7bb0d92ec7b3a5bcf564cf0f05b2a0118a907ef0dab04e7069",
-    "api/spec.yml": "a534862e31f75809ca5c3dd6d72fd4a1e79fdd587a6e992d9b0cc717f54b0854",
-    "api/swagger.json": "272a8858187f0701b2cbabe3fd353104c8a14821679339824e7c773d86490154",
-    "api/swagger.yaml": "1fccd3ba9889f8cfaafefac00a1f8008c99f654c1dff61931f894a98a7cb463b",
-    "docs/CONFIGURATION.md": "f4219f9a298d06ccfd77afd6e6533459c56e2ca5444846b11f7b662cc992e34e",
+    "api/spec.yml": "ff69eac11739c9e01360ac09cd350a4f86b684a65e0b2567964c14093db71d61",
+    "api/swagger.json": "6d34cc6c737222b2bf9e5220246926d7574926b615df2c5919c32a3e8648d563",
+    "api/swagger.yaml": "8e298592860e90494a39ac2c855f0fd46b21817ef02bd91895a1258b31ee251d",
+    "docs/CONFIGURATION.md": "7ca0ba055edb9bbb839cd74d5d35102cf53a831d609e511b839502aa2bfeb427",
     "docs/INDEX.md": "906422c3337b992de82d6119b4819d05c525c5403aba5c14b7604f86924d83ee",
-    "docs/INSTALL.md": "1335a4620ca74ebd142defd6433ca87a66a9504fbe67a622169bae262833f64f",
+    "docs/INSTALL.md": "3f83a01b4c9af6ba5a3a7b334dec176c43ff18861bcd687d6c5cf6c76de7163d",
     "docs/call-audio-implementation-guide.md": "4f8dbfc8b856dc45ae9d1d23a346f0904096229ad5bf1cfe2ecfe74eb9f60f70",
     "docs/call-video-guide.md": "d31682d0d34afa1ececdba757548d609dcf1e4c5a77612784bbcd853ce332948",
     "docs/calls-media-install.md": "f8d75ff90722b94e82be386faa5a8a3f0e99b1eb8e679e7044659148da6264bd",
@@ -21,7 +21,7 @@
     "docs/network-route.md": "44dea1a96fd9aad9a90276fc17367bb0a617575ea40403c912ec863231dce0c2",
     "docs/passkey-integration.md": "0541ed24e96b1c867a0b09814069fd72866b456ab962f2207aa64998c3632963",
     "docs/session-import.md": "4a0e40cd7003efe2f47f5249551788367e651b15caa572f46c6701e134a15622",
-    "docs/webhook-events.md": "e648f7f11611f42dab206c4a4e4d5b341c9e5a15f5eccb96b01cf266c7691782",
+    "docs/webhook-events.md": "aca783b7ee5ed540a2b674cc3d87fb35bdd4f52d18591a569c62efc608059d3c",
     "docs/whatsapp-web-call-integration.md": "33056b00e0768d152533fd1613a0b7ca463237c4c38c134268ec789f8a0921e8",
     "install.bat": "19876c1c04c37daea9567dd47494f0c1969ac502c67a51abf615c8f961930696",
     "install.sh": "6d29843fe05b929d7c989cea908bf1613a0b0368db3370227be0d44a04a7ef24",
@@ -29,6 +29,6 @@
   },
   "public_repository": "DinastIA-UK/use-dinastiapi",
   "schema": 1,
-  "source_commit": "e58440718556fde9bdc7ff8f9d34ed8696a966d3",
-  "version": "2.7.3"
+  "source_commit": "a24a3e266033db365f155a28ef3495d0602eb188",
+  "version": "2.7.4"
 }
