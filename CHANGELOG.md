@@ -1,5 +1,25 @@
 # 📋 Changelog - DinastiAPI
 
+## [v2.7.4] - 2026-12-09
+
+### ✨ Novidades desta Versão
+
+Para detalhes completos, veja a [release v2.7.4](https://github.com/DinastIA-UK/use-dinastiapi/releases/tag/v2.7.4).
+
+### 📦 Pacotes Disponíveis
+
+- Linux AMD64: `linux-amd64-v2.7.4.tar.gz`
+- Linux ARM64: `linux-arm64-v2.7.4.tar.gz`
+- macOS Intel: `darwin-amd64-v2.7.4.tar.gz`
+- macOS Apple Silicon: `darwin-arm64-v2.7.4.tar.gz`
+- Windows: `windows-amd64-v2.7.4.zip`
+
+### 🔐 Verificação
+
+Valide a integridade com: `sha256sum -c checksums.txt`
+
+---
+
 ## [v2.7.3] - 2026-12-04
 
 ### ✨ Novidades desta Versão
